@@ -1,0 +1,20 @@
+{
+  "base_name": "Capture_022",
+  "robot_model": "CR5",
+  "dataset_label": "collision",
+  "trajectory_id": "traj_01",
+  "contact_location": "upper_arm",
+  "contact_location_group": "upper_arm",
+  "contact_object": "chuizi",
+  "contact_strength": "medium",
+  "robot_rows": 14000,
+  "imu_rows": 3457,
+  "sensor_rows": 27629,
+  "group": "C22",
+  "folds": {
+    "fold1": "train",
+    "fold2": "val",
+    "fold3": "test"
+  },
+  "reference_event_count": 53
+}
