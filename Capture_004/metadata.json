@@ -1,0 +1,20 @@
+{
+  "base_name": "Capture_004",
+  "robot_model": "CR5",
+  "dataset_label": "collision",
+  "trajectory_id": "traj_01",
+  "contact_location": "tool",
+  "contact_location_group": "end",
+  "contact_object": "hand_push",
+  "contact_strength": "light",
+  "robot_rows": 13239,
+  "imu_rows": 3269,
+  "sensor_rows": 26141,
+  "group": "C04",
+  "folds": {
+    "fold1": "test",
+    "fold2": "train",
+    "fold3": "train"
+  },
+  "reference_event_count": 40
+}
