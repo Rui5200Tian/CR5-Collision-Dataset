@@ -1,0 +1,20 @@
+{
+  "title": "CR5 Robot Collision Detection Dataset With Joint, Inertial, and Force/Torque Sensor Signals",
+  "upload_type": "dataset",
+  "description": "This dataset contains 28 full-length recordings from a six-axis CR5 robot executing a repeated trajectory. Each recording includes joint positions, velocities and motor currents, inertial measurements, and six-axis force/torque measurements at the end effector. Force/torque measurements provided the reference times for 1,461 collision events. The recording conditions classify 215 events as light, 849 as moderate, and 397 as heavy. Each folder includes the three raw sensor streams, the event labels, and metadata specifying the contact conditions and threefold cross-validation assignments.",
+  "creators": [
+    {
+      "name": "Rui, Shuwang",
+      "affiliation": "Beihang University"
+    }
+  ],
+  "license": "cc-by-nc-4.0",
+  "version": "1.0.0",
+  "keywords": [
+    "robot collision detection",
+    "industrial robots",
+    "motor current",
+    "inertial sensing",
+    "force/torque sensing"
+  ]
+}
